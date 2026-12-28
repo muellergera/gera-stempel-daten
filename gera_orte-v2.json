@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "last_updated": "2026-12-28",
   "places": [
     {
@@ -104,7 +104,7 @@
     },
     {
       "id": "ferberturm-gera",
-      "category": "Baudenkmäler, Burgen & Schlösser",
+      "category": "Natur, Parks & Ausflugsziele",
       "name": "Ferberturm Gera",
       "short_description": "Bekannter Aussichtsturm in Gera.",
       "address": "Am Ferberturm 14, Gera",
@@ -112,56 +112,7 @@
       "lng": 12.0942,
       "wikipedia_url": "https://de.wikipedia.org/wiki/Ferberturm"
     },
-    {
-      "id": "osterburg-weida",
-      "category": "Baudenkmäler, Burgen & Schlösser",
-      "name": "Osterburg",
-      "short_description": "Historische Burganlage in Weida.",
-      "address": "Schloßberg 14, Weida",
-      "lat": 50.7745,
-      "lng": 12.0545,
-      "wikipedia_url": "https://de.wikipedia.org/wiki/Osterburg_(Weida)"
-    },
-    {
-      "id": "schloss-ronneburg",
-      "category": "Baudenkmäler, Burgen & Schlösser",
-      "name": "Schloss Ronneburg",
-      "short_description": "Historische Schlossanlage in Ronneburg.",
-      "address": "Schloßstraße 19, Ronneburg",
-      "lat": 50.8628,
-      "lng": 12.1815,
-      "wikipedia_url": "https://de.wikipedia.org/wiki/Schloss_Ronneburg"
-    },
-    {
-      "id": "schloss-crossen",
-      "category": "Baudenkmäler, Burgen & Schlösser",
-      "name": "Schloss Crossen",
-      "short_description": "Schlossanlage in Crossen an der Elster.",
-      "address": "Schloßberg 3, Crossen an der Elster",
-      "lat": 50.9772,
-      "lng": 11.976,
-      "wikipedia_url": "https://de.wikipedia.org/wiki/Schloss_Crossen"
-    },
-    {
-      "id": "schloss-christiansburg",
-      "category": "Baudenkmäler, Burgen & Schlösser",
-      "name": "Schloss Christiansburg",
-      "short_description": "Geschichtsträchtiges Schloss in Eisenberg.",
-      "address": "Schloß 1–5, Eisenberg",
-      "lat": 50.9685,
-      "lng": 11.908,
-      "wikipedia_url": "https://de.wikipedia.org/wiki/Schloss_Christiansburg"
-    },
-    {
-      "id": "schloss-bad-koestritz",
-      "category": "Baudenkmäler, Burgen & Schlösser",
-      "name": "Schloss Bad Köstritz",
-      "short_description": "Schlossanlage in Bad Köstritz.",
-      "address": "Julius-Sturm-Straße 4, Bad Köstritz",
-      "lat": 50.9288,
-      "lng": 12.0185,
-      "wikipedia_url": "https://de.wikipedia.org/wiki/Schloss_Bad_K%C3%B6stritz"
-    },
+
     {
       "id": "museumshoehler-gera",
       "category": "Museen & Kultur",
