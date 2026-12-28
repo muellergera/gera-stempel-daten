@@ -1,0 +1,316 @@
+{
+  "version": "1.1",
+  "last_updated": "2026-12-28",
+  "places": [
+    {
+      "id": "haus-schulenburg",
+      "category": "Bauhaus & Neues Bauen",
+      "name": "Haus Schulenburg Gera",
+      "short_description": "Museum & Architektur von Henry van de Velde (1913–15).",
+      "address": "Straße des Friedens 120, Gera",
+      "lat": 50.8691,
+      "lng": 12.0621,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Haus_Schulenburg"
+    },
+    {
+      "id": "frauenklinik-schaefer",
+      "category": "Bauhaus & Neues Bauen",
+      "name": "Frauenklinik Dr. Ernst Schäfer",
+      "short_description": "Ehemalige Klinik im Bauhausstil von Thilo Schoder (1929).",
+      "address": "Gagarinstraße, Gera",
+      "lat": 50.8805,
+      "lng": 12.0812,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Frauenklinik_Dr._Ernst_Sch%C3%A4fer"
+    },
+    {
+      "id": "haus-halpert",
+      "category": "Bauhaus & Neues Bauen",
+      "name": "Haus Halpert",
+      "short_description": "Wohnhaus im Bauhausstil von Thilo Schoder (1925/26). Privatbesitz, Außenbesichtigung.",
+      "address": "Kurt-Keicher-Straße 11, Gera",
+      "lat": 50.8825,
+      "lng": 12.0802,
+      "wikipedia_url": null
+    },
+    {
+      "id": "haus-sparmberg",
+      "category": "Bauhaus & Neues Bauen",
+      "name": "Haus Sparmberg",
+      "short_description": "Wohnhaus im Bauhausstil von Thilo Schoder (1931/32). Privatbesitz, Außenbesichtigung.",
+      "address": "Franz-Petrich-Straße, Gera",
+      "lat": 50.8841,
+      "lng": 12.0865,
+      "wikipedia_url": null
+    },
+    {
+      "id": "wohnanlage-ulmenhof",
+      "category": "Bauhaus & Neues Bauen",
+      "name": "Wohnanlage Ulmenhof",
+      "short_description": "Wohnanlage im Stil des Neuen Bauens von Thilo Schoder (1930).",
+      "address": "Ulmenhof, Gera",
+      "lat": 50.8878,
+      "lng": 12.084,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Ulmenhof_(Gera)"
+    },
+    {
+      "id": "haus-meyer",
+      "category": "Bauhaus & Neues Bauen",
+      "name": "Haus Meyer",
+      "short_description": "Wohnhaus im Bauhausstil von Thilo Schoder (1926). Privatbesitz, Außenbesichtigung.",
+      "address": "Gera",
+      "lat": 50.881,
+      "lng": 12.085,
+      "wikipedia_url": null
+    },
+    {
+      "id": "handelshof-sparkasse",
+      "category": "Bauhaus & Neues Bauen",
+      "name": "Handelshof (Sparkasse)",
+      "short_description": "Hochhaus im Stil des Neuen Bauens von Hans Brandt (1928/29).",
+      "address": "Schloßstraße, Gera",
+      "lat": 50.8788,
+      "lng": 12.0828,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Handelshof_(Gera)"
+    },
+    {
+      "id": "fahrzeugwerk-golde",
+      "category": "Bauhaus & Neues Bauen",
+      "name": "Fahrzeugwerk Golde (Golde-Bau)",
+      "short_description": "Historischer Industriebau von 1919.",
+      "address": "Gera-Debschwitz",
+      "lat": 50.8655,
+      "lng": 12.0785,
+      "wikipedia_url": null
+    },
+    {
+      "id": "seidenweberei-schulenburg-bessler",
+      "category": "Bauhaus & Neues Bauen",
+      "name": "Seidenweberei Schulenburg & Bessler",
+      "short_description": "Industriebau im Bauhausstil von Thilo Schoder (1925/26), heute Getzner Textil.",
+      "address": "Gera-Zwötzen",
+      "lat": 50.8515,
+      "lng": 12.0725,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Seidenweberei_Schulenburg_und_Bessler"
+    },
+    {
+      "id": "dahliengarten-brunnen",
+      "category": "Bauhaus & Neues Bauen",
+      "name": "Dahliengarten (Brunnen)",
+      "short_description": "Park mit Bauhaus-Gestaltung von Thilo Schoder (ca. 1928).",
+      "address": "Martinsgrund, Gera",
+      "lat": 50.8698,
+      "lng": 12.066,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Dahliengarten_(Gera)"
+    },
+    {
+      "id": "ferberturm-gera",
+      "category": "Baudenkmäler, Burgen & Schlösser",
+      "name": "Ferberturm Gera",
+      "short_description": "Bekannter Aussichtsturm in Gera.",
+      "address": "Am Ferberturm 14, Gera",
+      "lat": 50.8665,
+      "lng": 12.0942,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Ferberturm"
+    },
+    {
+      "id": "osterburg-weida",
+      "category": "Baudenkmäler, Burgen & Schlösser",
+      "name": "Osterburg",
+      "short_description": "Historische Burganlage in Weida.",
+      "address": "Schloßberg 14, Weida",
+      "lat": 50.7745,
+      "lng": 12.0545,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Osterburg_(Weida)"
+    },
+    {
+      "id": "schloss-ronneburg",
+      "category": "Baudenkmäler, Burgen & Schlösser",
+      "name": "Schloss Ronneburg",
+      "short_description": "Historische Schlossanlage in Ronneburg.",
+      "address": "Schloßstraße 19, Ronneburg",
+      "lat": 50.8628,
+      "lng": 12.1815,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Schloss_Ronneburg"
+    },
+    {
+      "id": "schloss-crossen",
+      "category": "Baudenkmäler, Burgen & Schlösser",
+      "name": "Schloss Crossen",
+      "short_description": "Schlossanlage in Crossen an der Elster.",
+      "address": "Schloßberg 3, Crossen an der Elster",
+      "lat": 50.9772,
+      "lng": 11.976,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Schloss_Crossen"
+    },
+    {
+      "id": "schloss-christiansburg",
+      "category": "Baudenkmäler, Burgen & Schlösser",
+      "name": "Schloss Christiansburg",
+      "short_description": "Geschichtsträchtiges Schloss in Eisenberg.",
+      "address": "Schloß 1–5, Eisenberg",
+      "lat": 50.9685,
+      "lng": 11.908,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Schloss_Christiansburg"
+    },
+    {
+      "id": "schloss-bad-koestritz",
+      "category": "Baudenkmäler, Burgen & Schlösser",
+      "name": "Schloss Bad Köstritz",
+      "short_description": "Schlossanlage in Bad Köstritz.",
+      "address": "Julius-Sturm-Straße 4, Bad Köstritz",
+      "lat": 50.9288,
+      "lng": 12.0185,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Schloss_Bad_K%C3%B6stritz"
+    },
+    {
+      "id": "museumshoehler-gera",
+      "category": "Museen & Kultur",
+      "name": "Museumshöhler Gera",
+      "short_description": "Einblicke in die historische Unterwelt der Stadt Gera.",
+      "address": "Nicolaiberg 3, Gera",
+      "lat": 50.878,
+      "lng": 12.0835,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Geraer_H%C3%B6hler"
+    },
+    {
+      "id": "museum-fuer-naturkunde-gera",
+      "category": "Museen & Kultur",
+      "name": "Museum für Naturkunde Gera",
+      "short_description": "Ausstellungen zu Naturräumen in Ostthüringen in einem Haus von 1686/88.",
+      "address": "Nicolaiberg 3, Gera",
+      "lat": 50.878,
+      "lng": 12.0835,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Museum_f%C3%BCr_Naturkunde_Gera"
+    },
+    {
+      "id": "stadtmuseum-gera",
+      "category": "Museen & Kultur",
+      "name": "Stadtmuseum",
+      "short_description": "Museum zur Geschichte der Stadt Gera.",
+      "address": "Museumsplatz 1, Gera",
+      "lat": 50.8772,
+      "lng": 12.0858,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Stadtmuseum_Gera"
+    },
+    {
+      "id": "museum-fuer-angewandte-kunst-gera",
+      "category": "Museen & Kultur",
+      "name": "Museum für Angewandte Kunst",
+      "short_description": "Ausstellungen zu Kunsthandwerk und Design.",
+      "address": "Greizer Straße 37, Gera",
+      "lat": 50.8722,
+      "lng": 12.0825,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Museum_f%C3%BCr_Angewandte_Kunst_(Gera)"
+    },
+    {
+      "id": "tierpark-gera",
+      "category": "Natur, Parks & Ausflugsziele",
+      "name": "Tierpark Gera",
+      "short_description": "Bewaldeter Zoo mit Arten der nördlichen Hemisphäre und Miniatur-Eisenbahn.",
+      "address": "Straße des Friedens 85, Gera",
+      "lat": 50.8705,
+      "lng": 12.0628,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Tierpark_Gera"
+    },
+    {
+      "id": "geraer-stadtwald",
+      "category": "Natur, Parks & Ausflugsziele",
+      "name": "Geraer Stadtwald",
+      "short_description": "Weitläufiges Waldgebiet mit Wanderwegen, Spielplatz und Freiland-Gehege.",
+      "address": "Gera (Westen)",
+      "lat": 50.8685,
+      "lng": 12.0435,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Geraer_Stadtwald"
+    },
+    {
+      "id": "kuechengarten-gera",
+      "category": "Natur, Parks & Ausflugsziele",
+      "name": "Küchengarten",
+      "short_description": "Historische Parkanlage zum Spazieren und Entspannen.",
+      "address": "Küchengartenallee, Gera",
+      "lat": 50.8778,
+      "lng": 12.0715,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/K%C3%BCchengarten_(Gera)"
+    },
+    {
+      "id": "lutherlinde-gera",
+      "category": "Natur, Parks & Ausflugsziele",
+      "name": "Die Lutherlinde Gera",
+      "short_description": "Historischer Baum und Naturdenkmal.",
+      "address": "Falkenweg, Gera",
+      "lat": 50.8588,
+      "lng": 12.056,
+      "wikipedia_url": null
+    },
+    {
+      "id": "lasur-gera",
+      "category": "Natur, Parks & Ausflugsziele",
+      "name": "Lasur",
+      "short_description": "Natur- und Ausflugsziel im Stadtteil Zwötzen.",
+      "address": "Gera-Zwötzen",
+      "lat": 50.8485,
+      "lng": 12.0775,
+      "wikipedia_url": null
+    },
+    {
+      "id": "kalte-eiche-gera",
+      "category": "Natur, Parks & Ausflugsziele",
+      "name": "Kalte Eiche",
+      "short_description": "Markante, alte Stieleiche und beliebtes Wander- und Ausflugsziel.",
+      "address": "Gera-Ernsee / Stadtwald (Westen)",
+      "lat": 50.8655,
+      "lng": 12.0128,
+      "wikipedia_url": null
+    },
+    {
+      "id": "st-salvator-gera",
+      "category": "Kirchen & Sakralbauten",
+      "name": "St. Salvator",
+      "short_description": "Kirche auf dem Nicolaiberg in Gera.",
+      "address": "Nicolaiberg 4, 07545 Gera",
+      "lat": 50.878,
+      "lng": 12.0835,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Salvatorkirche_(Gera)"
+    },
+    {
+      "id": "st-johanniskirche-gera",
+      "category": "Kirchen & Sakralbauten",
+      "name": "St. Johanniskirche",
+      "short_description": "Kirche in der Zabelstraße in Gera.",
+      "address": "Zabelstraße 2, 07545 Gera",
+      "lat": 50.8794,
+      "lng": 12.0838,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Johanniskirche_(Gera)"
+    },
+    {
+      "id": "st-trinitatis-gera",
+      "category": "Kirchen & Sakralbauten",
+      "name": "St. Trinitatis",
+      "short_description": "Kirche in der Talstraße in Gera.",
+      "address": "Talstraße, 07545 Gera",
+      "lat": 50.8753,
+      "lng": 12.0789,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Trinitatiskirche_(Gera)"
+    },
+    {
+      "id": "st-elisabeth-gera",
+      "category": "Kirchen & Sakralbauten",
+      "name": "St. Elisabeth",
+      "short_description": "Kirche in der Kleiststraße in Gera.",
+      "address": "Kleiststraße 7, 07546 Gera",
+      "lat": 50.8732,
+      "lng": 12.0811,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/St._Elisabeth_(Gera)"
+    },
+    {
+      "id": "st-marien-gera",
+      "category": "Kirchen & Sakralbauten",
+      "name": "St. Marien",
+      "short_description": "Kirche in Gera-Untermhaus.",
+      "address": "Gries 1X, 07548 Gera",
+      "lat": 50.8778,
+      "lng": 12.0631,
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Marienkirche_(Gera-Untermhaus)"
+    }
+  ]
+}
